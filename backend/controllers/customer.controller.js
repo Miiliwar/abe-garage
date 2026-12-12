@@ -105,5 +105,5 @@ module.exports = {
   getCustomerById,
   updateCustomer,
   searchCustomers,
-  deleteCustomer, // <-- ADDED
+  deleteCustomer, 
 };
